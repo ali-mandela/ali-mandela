@@ -3,8 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Sparkles, ArrowRight, ArrowUpRight, Github, FileText } from "lucide-react";
-import { AMDAK_URL } from "@/lib/site";
+import { Sparkles, ArrowRight, Github, FileText } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export default function Hero() {
@@ -30,16 +29,6 @@ export default function Hero() {
           <div className="w-1 h-1 rounded-full bg-highlight-text/30" />
           <span>Based in Bangalore</span>
         </div>
-
-        <a
-          href={AMDAK_URL}
-          target="_blank"
-          rel="noopener"
-          className="group inline-flex items-center gap-2 mb-8 -mt-4 text-sm text-primary-text hover:text-highlight-text transition-colors"
-        >
-          Founder of <span className="text-highlight-text font-semibold underline decoration-highlight-text/30 underline-offset-4 group-hover:decoration-highlight-text">Amdak Labs</span>
-          <ArrowUpRight className="w-4 h-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-        </a>
 
         <p className="text-lg md:text-2xl text-primary-text max-w-2xl mb-12 leading-relaxed font-light">
           Product-focused Software Engineer building <span className="text-highlight-text font-normal">scalable multi-tenant SaaS</span> platforms and  <span className="text-highlight-text font-normal">AI-powered systems</span>  . Focused on clean architecture, intelligent automation, and production-grade engineering.

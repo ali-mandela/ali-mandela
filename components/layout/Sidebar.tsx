@@ -57,7 +57,7 @@ export default function Sidebar({ mode, toggleMode, isTransitioning }: SidebarPr
 
   return (
     <aside className={cn(
-      "fixed left-0 top-0 h-full w-20 flex-col items-center py-8 z-50 border-r transition-all duration-500 hidden md:flex",
+      "fixed left-0 top-9 h-[calc(100%-2.25rem)] w-20 flex-col items-center py-8 z-50 border-r transition-all duration-500 hidden md:flex",
       mode === "normal" 
         ? "bg-black/20 backdrop-blur-xl border-white/5" 
         : "bg-zinc-900/40 backdrop-blur-md border-zinc-800"

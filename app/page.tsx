@@ -2,6 +2,7 @@
 
 import React from "react";
 import { AMDAK_URL } from "@/lib/site";
+import AmdakBanner from "@/components/layout/AmdakBanner";
 import Sidebar from "@/components/layout/Sidebar";
 import MobileNav from "@/components/layout/MobileNav";
 import ModeWrapper from "@/components/layout/ModeWrapper";
@@ -21,7 +22,8 @@ export default function Home() {
   const { mode, toggleMode, isTransitioning } = usePortfolioMode();
 
   return (
-    <div className="bg-background text-foreground min-h-screen">
+    <div className="bg-background text-foreground min-h-screen pt-9">
+      <AmdakBanner />
       <Sidebar
         mode={mode}
         toggleMode={toggleMode}
