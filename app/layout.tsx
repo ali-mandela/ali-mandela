@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Inter, JetBrains_Mono } from "next/font/google";
 import VisitTracker from "@/components/analytics/VisitTracker";
 import "./globals.css";
+import { SITE_URL, AMDAK_URL } from "@/lib/site";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -19,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://amdak.in"),
+  metadataBase: new URL(SITE_URL),
   title: "Muhammad Ali | Software Engineer — SaaS, AI & Web Development | Kargil, Leh, Ladakh",
   description: "Software Engineer building scalable SaaS platforms, AI-powered systems, and web/app solutions — serving clients across Kargil, Leh & Ladakh, and Bangalore. FastAPI, Next.js, Angular, MongoDB.",
   keywords: [
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Muhammad Ali | Software Engineer — SaaS, AI & Web Development",
     description: "Architecting scalable SaaS and AI-powered systems — serving clients across Kargil, Leh & Ladakh, and Bangalore.",
-    url: "https://amdak.in",
+    url: SITE_URL,
     siteName: "Muhammad Ali Portfolio",
     type: "website",
     locale: "en_US",
@@ -72,18 +73,18 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   alternates: {
-    canonical: "https://amdak.in",
+    canonical: SITE_URL,
   },
 };
 
 const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://amdak.in/#person",
+  "@id": `${SITE_URL}/#person`,
   "name": "Muhammad Ali",
   "jobTitle": "Software Engineer",
-  "url": "https://amdak.in",
-  "image": "https://amdak.in/apple-touch-icon.png",
+  "url": SITE_URL,
+  "image": `${SITE_URL}/apple-touch-icon.png`,
   "email": "mailto:muhammadali.nitrkl@gmail.com",
   "telephone": "+91-9682184658",
   "homeLocation": {
@@ -105,6 +106,11 @@ const personLd = {
       "addressCountry": "IN",
     },
   },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Amdak Labs",
+    "url": AMDAK_URL,
+  },
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "National Institute of Technology Rourkela",
@@ -113,7 +119,8 @@ const personLd = {
     "https://github.com/ali-mandela",
     "https://www.linkedin.com/in/muhammadali-01/",
     "https://huggingface.co/alimandela",
-    "https://leetcode.com/u/am__/"
+    "https://leetcode.com/u/am__/",
+    AMDAK_URL
   ],
   "knowsAbout": [
     "Software Engineering",
@@ -136,8 +143,8 @@ const serviceLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Muhammad Ali — Software, AI & Web Development Services",
-  "image": "https://amdak.in/apple-touch-icon.png",
-  "url": "https://amdak.in",
+  "image": `${SITE_URL}/apple-touch-icon.png`,
+  "url": SITE_URL,
   "priceRange": "$$",
   "email": "muhammadali.nitrkl@gmail.com",
   "telephone": "+91-9682184658",
@@ -153,7 +160,7 @@ const serviceLd = {
     "Backend Architecture & API Development",
     "Frontend Engineering & Web Development",
   ],
-  "provider": { "@id": "https://amdak.in/#person" },
+  "provider": { "@id": `${SITE_URL}/#person` },
 };
 
 export default function RootLayout({

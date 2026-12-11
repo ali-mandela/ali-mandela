@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { AMDAK_URL } from "@/lib/site";
 import Sidebar from "@/components/layout/Sidebar";
 import MobileNav from "@/components/layout/MobileNav";
 import ModeWrapper from "@/components/layout/ModeWrapper";
@@ -209,7 +210,10 @@ export default function Home() {
 
       {/* Footer / Copyright */}
       <footer className="fixed bottom-8 right-12 text-[10px] font-mono text-primary-text/40 tracking-widest uppercase z-50 pointer-events-none">
-        © 2026 Muhammad Ali · SaaS & AI Engineer
+        © 2026 Muhammad Ali · SaaS & AI Engineer ·{" "}
+        <a href={AMDAK_URL} target="_blank" rel="noopener" className="pointer-events-auto underline-offset-4 hover:underline hover:text-highlight-text transition-colors">
+          Amdak Labs
+        </a>
         <VisitorCount prefix=" · " />
       </footer>
     </div>

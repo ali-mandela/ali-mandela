@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amdak.in/sitemap.xml
+Sitemap: https://portfolio.amdak.in/sitemap.xml

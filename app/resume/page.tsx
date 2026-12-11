@@ -7,12 +7,13 @@ import {
   resumePreviewUrl,
 } from "@/lib/resume";
 import VisitorCount from "@/components/analytics/VisitorCount";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Resume | Muhammad Ali — Software Engineer",
   description: "Resume of Muhammad Ali, Software Engineer — SaaS, AI & Web Development.",
   alternates: {
-    canonical: "https://amdak.in/resume",
+    canonical: `${SITE_URL}/resume`,
   },
 };
 

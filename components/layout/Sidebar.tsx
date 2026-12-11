@@ -18,8 +18,10 @@ import {
   Mail,
   MessageSquare,
   Heart,
-  FileText
+  FileText,
+  Building2
 } from "lucide-react";
+import { AMDAK_URL } from "@/lib/site";
 
 interface SidebarProps {
   mode: PortfolioMode;
@@ -37,6 +39,7 @@ const navItems = [
 ];
 
 const socialItems = [
+  { icon: Building2, href: AMDAK_URL, label: "Amdak Labs" },
   { icon: Github, href: "https://github.com/ali-mandela", label: "GitHub" },
   { icon: Linkedin, href: "https://www.linkedin.com/in/muhammadali-01/", label: "LinkedIn" },
   { icon: Mail, href: "mailto:muhammadali.nitrkl@gmail.com", label: "Email" },
